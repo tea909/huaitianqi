@@ -494,5 +494,12 @@ body{
 })();
 </script>
 <audio id="rainAudio" src="./yinghua.mp3" loop preload="auto">
-</body>
-</html>
+<script>
+  const bgm = document.getElementById("rainAudio");
+  function playBgm(){
+    bgm.play().catch(()=>{});
+  }
+  window.addEventListener('pointerdown', playBgm, {once:true});
+  window.addEventListener('touchstart', playBgm, {once:true});
+  window.addEventListener('keydown', playBgm, {once:true});
+</script>
